@@ -9,5 +9,5 @@ Hi! My name is **Louis**.
 
 ## A Picture of Sapporo
 
-! This is where I went in January! (IMG_1624.jpg)
+![This is where I went in January!](IMG_1624.jpg)
 

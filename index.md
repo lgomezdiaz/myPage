@@ -11,7 +11,7 @@ Hi! My name is **Louis**.
 
 ![This is where I went in January!](IMG_1624.jpg)
 
-## In Hokkaido (Where Sapporo is) people like to eat barbecue
+## In Hokkaido (Where Sapporo is) people like to eat lamb/mutton barbecue!
 
 ![Japanese BBQ](https://mytravelnote.com/wp-content/uploads/2024/10/yozorano29.webp)
 

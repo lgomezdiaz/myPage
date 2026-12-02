@@ -7,7 +7,7 @@ Hi! My name is **Louis**.
 - Short lines at the airport
 
 
-## A Picture of Sapporo
+## A Picture of Sapporo ( I visited in January)
 
 ![This is where I went in January!](IMG_1624.jpg)
 
